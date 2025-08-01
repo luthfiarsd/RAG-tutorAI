@@ -1,0 +1,14 @@
+{
+  "entity_labels": [
+    "ORG",
+    "PERSON",
+    "PRODUCT",
+    "WORK_OF_ART",
+    "EVENT",
+    "DATE",
+    "TIME",
+    "MONEY",
+    "PERCENT"
+  ],
+  "semantic_similarity_threshold": 0.7
+}

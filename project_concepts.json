@@ -1,0 +1,122 @@
+{
+  "wbs_related": [
+    "wbs",
+    "work breakdown",
+    "decomposition",
+    "hierarchy",
+    "breakdown structure",
+    "task breakdown",
+    "activity breakdown",
+    "structure"
+  ],
+  "planning": [
+    "planning",
+    "schedule",
+    "timeline",
+    "milestone",
+    "gantt",
+    "pert",
+    "critical path",
+    "baseline",
+    "roadmap",
+    "agenda",
+    "forecast"
+  ],
+  "management": [
+    "management",
+    "methodology",
+    "framework",
+    "process",
+    "procedure",
+    "pmbok",
+    "agile",
+    "scrum",
+    "waterfall",
+    "kanban",
+    "lean",
+    "prince2"
+  ],
+  "resources": [
+    "resource",
+    "budget",
+    "cost",
+    "allocation",
+    "capacity",
+    "workload",
+    "staffing",
+    "human resource",
+    "material",
+    "equipment",
+    "funding"
+  ],
+  "quality": [
+    "quality",
+    "assurance",
+    "control",
+    "standard",
+    "criteria",
+    "metric",
+    "kpi",
+    "performance",
+    "deliverable",
+    "acceptance",
+    "review"
+  ],
+  "risk": [
+    "risk",
+    "uncertainty",
+    "mitigation",
+    "assessment",
+    "contingency",
+    "issue",
+    "threat",
+    "opportunity",
+    "probability",
+    "impact"
+  ],
+  "stakeholder": [
+    "stakeholder",
+    "communication",
+    "team",
+    "collaboration",
+    "client",
+    "sponsor",
+    "user",
+    "customer",
+    "vendor",
+    "supplier",
+    "partner"
+  ],
+  "execution": [
+    "execution",
+    "implementation",
+    "delivery",
+    "deployment",
+    "rollout",
+    "launch",
+    "go-live",
+    "production",
+    "release"
+  ],
+  "monitoring": [
+    "monitoring",
+    "tracking",
+    "progress",
+    "status",
+    "reporting",
+    "dashboard",
+    "metrics",
+    "measurement",
+    "evaluation"
+  ],
+  "closure": [
+    "closure",
+    "completion",
+    "handover",
+    "lessons learned",
+    "retrospective",
+    "post-mortem",
+    "documentation",
+    "archive"
+  ]
+}
